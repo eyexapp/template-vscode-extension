@@ -1,0 +1,25 @@
+# Build output
+dist/
+out/
+
+# Dependencies
+node_modules/
+
+# Test
+.vscode-test/
+coverage/
+
+# Package
+*.vsix
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo

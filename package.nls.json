@@ -1,0 +1,10 @@
+{
+  "ext.displayName": "VS Code Extension Template",
+  "ext.description": "A production-ready VS Code extension template with clean architecture",
+  "commands.helloWorld": "Hello World",
+  "views.container": "Extension Template",
+  "views.treeView": "Tree View",
+  "views.webviewPanel": "Webview Panel",
+  "config.enable": "Enable or disable the extension",
+  "config.logLevel": "Set the log level for the output channel"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "vscode-extension",
+  "displayName": "VS Code Extension",
+  "description": "Visual Studio Code extension template with TypeScript, extension API, and testing framework",
+  "category": "devtool",
+  "language": "typescript",
+  "framework": "vscode-extension-api",
+  "stack": ["typescript", "vscode-api", "webpack", "mocha"],
+  "features": ["commands", "views", "webview", "language-support", "testing", "packaging"],
+  "commands": {
+    "dev": "npm run watch",
+    "build": "npm run compile",
+    "test": "npm test",
+    "lint": "npm run lint"
+  },
+  "packageManager": "npm",
+  "ci": {
+    "workflowTemplate": "vscode-extension",
+    "runner": "ubuntu-latest",
+    "runtime": {
+      "name": "node",
+      "version": "20",
+      "setup": "actions/setup-node@v4",
+      "cache": "npm"
+    },
+    "services": {},
+    "steps": {
+      "install": "npm ci",
+      "build": "npm run compile",
+      "test": "npm test",
+      "lint": "npm run lint"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "ext.displayName": "VS Code Uzantı Şablonu",
+  "ext.description": "Temiz mimari ile üretim kalitesinde VS Code uzantı şablonu",
+  "commands.helloWorld": "Merhaba Dünya",
+  "views.container": "Uzantı Şablonu",
+  "views.treeView": "Ağaç Görünümü",
+  "views.webviewPanel": "Webview Paneli",
+  "config.enable": "Uzantıyı etkinleştir veya devre dışı bırak",
+  "config.logLevel": "Çıktı kanalı için günlük seviyesini ayarla"
+}
